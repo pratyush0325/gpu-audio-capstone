@@ -1,0 +1,5 @@
+{
+  "tone_frames": 90,
+  "within_one_bin": 90,
+  "bin_width_hz": 15.625
+}

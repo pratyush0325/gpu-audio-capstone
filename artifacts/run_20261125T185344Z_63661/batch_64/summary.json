@@ -1,0 +1,14 @@
+{
+"status":"passed","backend":"CUDA+cuFFT",
+"device":"NVIDIA GeForce RTX 3070 Laptop GPU","cufft_version":12500,
+"clips":256,"frames":3584,"samples_per_clip":16000,"sample_rate":16000,
+"fft_size":2048,"hop":1024,"batch_capacity":64,"batches":4,"repeats":3,
+"max_relative_power_error":5.85715090502e-07,"max_centroid_error_hz":0.00146484375,"max_peak_error_bins":0,
+"upload_ms":2.4941226989,
+"window_ms":0.160618668422,
+"fft_ms":0.159967998043,
+"power_ms":0.128682665527,
+"reduce_ms":0.0830506673083,
+"download_ms":2.22040534019,
+"cpu_reference_ms":307.218535,"loop_wall_ms":367.3744
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "Makefile",
+    "sha256": "2e64dc046f7410f182be86ba445d46771067671da82e7be16cc171d555dd8db3"
+  },
+  {
+    "path": "README.md",
+    "sha256": "cc895fa20714c6f0131a6c53ca2aad59805bb69fd97677c0aedf97ac94505b08"
+  },
+  {
+    "path": "run.sh",
+    "sha256": "80971d8f03195ba4cf17cb91e30e72f0d6ce41b49721b96501ea30cb5e92b9fb"
+  },
+  {
+    "path": "src/audio.h",
+    "sha256": "39e12bf6f619effbd624e73e4d17bcbfdb890734662ea8bc7fcef70d6486e2db"
+  },
+  {
+    "path": "src/audio_io.cc",
+    "sha256": "c1ee425c9e9252b41aaf418eede1d319782b09874c4a8527c21af98fbbaa845c"
+  },
+  {
+    "path": "src/cpu_fft.cc",
+    "sha256": "afba4073f042af56a272cc1511d2bc03af10bca9aa1d0e9d7463a52fe58802c2"
+  },
+  {
+    "path": "src/gpu_spectrum.cu",
+    "sha256": "6f173b9422cfd092e5e9f31c617ba0bc508add7efd4decccca312e12f545f7a7"
+  },
+  {
+    "path": "src/main.cc",
+    "sha256": "f932e529b78f67a9b05e4b556d016cbd86ebf1ede29aa72b1226dd2ed4a482a8"
+  },
+  {
+    "path": "tests/cpu_tests.cc",
+    "sha256": "f1533e2fee296f1b3907f4d364ef3ad46eb9cd370011472e083f52fd576a9f80"
+  },
+  {
+    "path": "tools/benchmark.py",
+    "sha256": "4459a33799f923a2269d74ee536deb193dc1b7a45a2b34a2966a62d77a131723"
+  },
+  {
+    "path": "tools/generate_audio.py",
+    "sha256": "056b0c46c024e712587dfdef64c0ff1cc5aebd44bbf0d2ef6e96456a394378d7"
+  },
+  {
+    "path": "tools/report.py",
+    "sha256": "65a6b42898dff3c4e3c0bf9f1079c0d179040a8a1ae19fe0586f921cbf8c3e80"
+  }
+]

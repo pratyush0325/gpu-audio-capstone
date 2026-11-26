@@ -1,0 +1,8 @@
+Backend: CUDA + cuFFT
+GPU: NVIDIA GeForce RTX 3070 Laptop GPU
+Clips: 256; FFT size: 2048; frames/clip: 14; batch: 64
+Batch 0: validated 896 frames across 3 timed trials
+Batch 1: validated 896 frames across 3 timed trials
+Batch 2: validated 896 frames across 3 timed trials
+Batch 3: validated 896 frames across 3 timed trials
+PASS: 256 clips, 3584 unique frames validated. Evidence: "artifacts/run_20261125T185344Z_63661/batch_64"

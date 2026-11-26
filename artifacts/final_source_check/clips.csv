@@ -1,0 +1,6 @@
+clip_index,filename,frames,mean_peak_hz,mean_centroid_hz,sample_index
+0,"clip_0000_tone.wav",30,1069.79167,1074.70016,0
+1,"clip_0001_dual.wav",30,4352.08333,4111.99072,1
+2,"clip_0002_chirp.wav",30,2000.52083,2003.3408,2
+3,"clip_0003_noise.wav",30,3530.72917,3987.81267,3
+4,"clip_0004_tone.wav",30,4890.625,4889.33379,4

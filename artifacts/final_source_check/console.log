@@ -1,0 +1,6 @@
+Backend: CUDA + cuFFT
+GPU: NVIDIA GeForce RTX 3070 Laptop GPU
+Clips: 5; FFT size: 1024; frames/clip: 30; batch: 3
+Batch 0: validated 90 frames across 2 timed trials
+Batch 1: validated 60 frames across 2 timed trials
+PASS: 5 clips, 150 unique frames validated. Evidence: "outputs/gpu-audio-capstone/artifacts/final_source_check"

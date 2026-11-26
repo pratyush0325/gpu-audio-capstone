@@ -1,0 +1,4 @@
+Final source check after Google formatting:
+./build/audio_analyzer --input data/audio --output artifacts/final_source_check --fft-size 1024 --hop 512 --batch 3 --limit 5 --repeats 2 --samples 5
+
+This check uses the final submitted source, CUDA 13.5 and cuFFT 12.5.0 on the same RTX 3070 Laptop GPU. Five clips form batches of three and two. The evidence is a correctness check, not another batch-size benchmark.
